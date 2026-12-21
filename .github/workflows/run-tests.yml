@@ -21,7 +21,7 @@ jobs:
       matrix:
         os: [ubuntu-latest, windows-latest]
         php: [8.4, 8.3]
-        laravel: [13.*, 12.*, 11.*, 10.*]
+        laravel: [13.*, 12.*]
         stability: [prefer-lowest, prefer-stable]
         livewire: [4.*, 3.*]
         include:
@@ -31,15 +31,6 @@ jobs:
           - laravel: 12.*
             testbench: 10.*
             pest: 3.*
-          - laravel: 11.*
-            testbench: 9.*
-            pest: 3.*
-          - laravel: 10.*
-            testbench: 8.*
-            pest: 2.*
-        exclude:
-          - laravel: 10.*
-            livewire: 4.*
 
     name: PHP${{ matrix.php }} - Laravel${{ matrix.laravel }} - Livewire${{ matrix.livewire }} - ${{ matrix.stability }} - ${{ matrix.os }}
 
