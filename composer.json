@@ -68,6 +68,16 @@
         "allow-plugins": {
             "pestphp/pest-plugin": true,
             "phpstan/extension-installer": true
+        },
+        "policy": {
+            "advisories": {
+                "ignore": {
+                    "laravel/framework": {
+                        "constraint": "<12.0",
+                        "reason": "Laravel 10 and 11 no longer receive security fixes, but are still tested against."
+                    }
+                }
+            }
         }
     },
     "extra": {
