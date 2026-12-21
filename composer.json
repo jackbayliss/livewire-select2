@@ -75,6 +75,10 @@
                     "laravel/framework": {
                         "constraint": "<12.0",
                         "reason": "Laravel 10 and 11 no longer receive security fixes, but are still tested against."
+                    },
+                    "nesbot/carbon": {
+                        "constraint": "<3.0",
+                        "reason": "Laravel 10 requires Carbon 2."
                     }
                 }
             }
